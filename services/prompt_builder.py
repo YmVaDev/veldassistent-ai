@@ -23,10 +23,12 @@ class PromptBuilder:
 
     def build_habitat_illustration(self, species):
 
-        return (
+        template = (
             BASE_DIR
             / "prompts"
             / "species_habitat_illustration.txt"
-        ).read_text(
-            encoding="utf-8"
+        ).read_text(encoding="utf-8")
+
+        return template.format(
+            habitat=species["habitat"]
         )

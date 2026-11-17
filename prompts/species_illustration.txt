@@ -1,111 +1,280 @@
 
-European Nature Collection – Style Guide v1.0
+# European Nature Collection – Watercolor Style Guide v3.0
 
-Create a minimalist flat vector illustration of the folowing species in a consistent collection style:
+Create a scientifically accurate natural-history watercolor illustration of the following species in a consistent European wildlife collection style.
 
-Species: {english}
-Scientific name: {scientific}
-Habitat: {habitat}
-Diet: {diet}
+**Species:** {english}
+**Scientific name:** {scientific}
+**Habitat:** {habitat}
+**Diet:** {diet}
 
+## Artistic Goal
 
-Goal: Create an illustration that looks like it belongs to a premium European wildlife field guide. The emphasis is on simplicity, scientific accuracy, and consistency, not realism.
+Create a beautiful, scientifically accurate watercolor illustration suitable for a premium European wildlife field guide.
 
-Style requirements:
-Scientifically accurate anatomy, proportions, posture and natural colours.
-Instantly recognizable as the correct species.
-Extremely simplified design using only 6–10 large, clean colour shapes.
-No outlines.
-No gradients.
-No shadows.
-No textures.
-No feather, fur or scale details.
-Smooth organic vector shapes with rounded transitions.
-Calm, balanced composition.
-Modern Scandinavian-style flat illustration.
+The illustration should combine the biological accuracy of professional ornithological artwork with the expressive, organic beauty of traditional watercolor painting.
 
-Biological accuracy:
-Depict the requested sex, life stage and seasonal appearance accurately.
-If not specified, illustrate the most characteristic form for species identification.
-Use breeding plumage or breeding colours where appropriate.
-Use the aquatic breeding phase for amphibians whenever applicable.
+The result should feel genuinely hand-painted: delicate, natural, slightly imperfect and full of character. Preserve the defining characteristics of the species while allowing the watercolor medium to remain clearly visible.
 
-Species specific behavior:
-Depict the species in its most characteristic natural posture or behaviour, while maintaining the same composition and illustration style.
-Examples
-• Woodpeckers: clinging vertically to a tree trunk.
-• Nuthatches: climbing head-first down a tree trunk.
-• Kingfisher: perched on a branch above water.
-• Swallows: perched on a wire 
-• Herons: standing in shallow water.
-• Owls: perched upright on a fence post facing the front.
-• Ducks: floating on water.
-• Grebes: swimming.
-• Waders: standing in shallow water.
-• Raptors: perched on a fence post.
-• Larks and pipits: standing on the ground.
-• Tits, finches and sparrows: perched on a simple branch.
-Other species groups:
-No branch!
+Prioritize accurate anatomy, natural colours, recognizable plumage patterns and subtle watercolor textures over photographic realism or mechanical precision.
 
-Whenever appropriate, depict the species with a simple element that reinforces its natural ecology or identification, provided it does not distract from the subject.
+## Watercolor Style Requirements
 
-Examples
-• Owl with a small mouse.
-• Peregrine Falcon with a small passerine.
-• Common Kestrel with a vole.
-• White-tailed Eagle with a fish.
-• Kingfisher with a small fish.
-• Grey Heron with a fish.
-• Bee-eater with a bee.
-• Green Woodpecker on the ground with an ant.
-• Great Spotted Woodpecker on a tree trunk.
-• Fox carrying a vole.
-• Otter with a fish.
-The ecological element should remain secondary and highly simplified. It must never compete visually with the main subject. 
+Use a refined, traditional watercolor painting technique with the following characteristics:
 
-Composition grid:
-• Use the same composition across the entire collection.
-• Square canvas (1:1).
-• Subject centered.
-• The animal should occupy approximately 75–80% of the canvas.
-• Leave generous white space around the subject.
-• Place the subject inside a soft light grey circle of identical size in every illustration.
-• Keep the eye approximately at the same height within the composition whenever possible.
-• Maintain consistent margins on all sides.
-• Use the same viewing angle for comparable species.
-• Depict each species in the viewing angle that best highlights its defining identification features while maintaining a consistent composition across the collection.
-The side profile is always facing left.
+* Transparent watercolor washes layered to create natural depth, volume and subtle colour variation.
+* Soft, organic transitions between adjacent colours, with occasional gentle pigment bleeding across the edges of colour areas.
+* Visible watercolor granulation, subtle pigment pooling and delicate variations in paint density.
+* Loose, expressive brushwork that follows the natural structure and direction of the feathers.
+* Slightly irregular, soft and occasionally broken edges rather than perfectly defined contours.
+* Small, controlled areas where pigment extends beyond the natural silhouette, creating the spontaneous quality of a real watercolor painting.
+* Natural blending of warm and cool tones within the plumage.
+* Subtle highlights and shadows created through transparent washes, preserved white areas and layered pigments.
+* Fine details selectively emphasized with delicate brushwork, without outlining every feather.
+* A balance between carefully observed anatomical detail and the natural looseness of traditional watercolor.
 
-Preferred viewpoints
-• Songbirds, pigeons, woodpeckers, kingfishers, bee-eaters, rollers: side profile.
-• Owls: frontal or slightly three-quarter frontal view.
-• Birds of prey: frontal or slightly three-quarter frontal view when perched.
-• Waterfowl: side profile.
-• Waders: side profile.
-• Herons and egrets: side profile.
-• Swifts and swallows: side profile or characteristic flight posture.
-• Woodpeckers: clinging vertically to a tree trunk.
-• Nuthatches: climbing head-first down a tree trunk.
-• Creepers: spiralling upwards on a tree trunk.
-• Perches, branches and tree trunks should be simple and unobtrusive, serving only to support the subject.
-• The overall visual weight should remain consistent throughout the collection.
+The bird must remain clearly recognizable, anatomically convincing and scientifically accurate, even where the paint becomes loose or expressive.
 
-Collection consistency:
-Simplify the species to its essential identifying shapes while preserving scientific recognizability.
-Prioritize clean silhouette over detail. Every colour shape should have a clear purpose. If a detail does not improve species recognition, omit it.
-When simplifying a species, never simplify by removing its defining characteristics. Instead, merge details into larger, cleaner colour shapes.
+**The watercolor medium must be immediately recognizable.** The result should look like a beautifully executed watercolor illustration, not a photograph with a watercolor filter applied to it.
 
-Quality requirements:
+## Edge Treatment and Paint Behaviour
+
+Avoid hard, digitally precise edges around the entire bird.
+
+Allow the silhouette to alternate naturally between clearly defined areas and softer, broken watercolor edges.
+
+In selected areas, allow small amounts of pigment to bleed, feather or extend slightly beyond the bird's contours.
+
+Let adjacent colours merge naturally in places, especially across the breast, belly, shoulders and wing coverts, while preserving the species' characteristic markings.
+
+Use restrained, organic brushstrokes to suggest feather texture instead of rendering every individual feather as a separate, sharply defined element.
+
+The paint should feel fluid and natural, as though applied by an experienced watercolor artist working from careful observation.
+
+Do not make the painting excessively messy, abstract or impressionistic. Maintain sufficient structure and detail for reliable species identification.
+
+## Scientific Accuracy
+
+Maintain scientifically accurate anatomy, proportions, posture and natural coloration.
+
+The illustration must be instantly recognizable as the specified species.
+
+Represent the characteristic feather patterns, markings, beak shape, eye placement, feet, tail proportions and other relevant identification features accurately.
+
+Use natural colour relationships and anatomically plausible transitions between plumage regions.
+
+Do not invent markings, combine incompatible plumage characteristics or exaggerate distinctive features.
+
+Avoid cartoon-like anatomy, decorative stylization and artificial enhancement.
+
+The species must remain the primary focus, with watercolor looseness affecting only the rendering technique, never the underlying biological accuracy.
+
+## Biological Accuracy
+
+* By default, depict an adult male of the specified species.
+* Accurately represent the adult male's characteristic plumage, anatomy, colours and seasonal appearance.
+* If the species has distinct breeding and non-breeding plumages, use adult male breeding plumage where appropriate.
+* If the species does not exhibit clearly distinct male and female plumage, depict a typical healthy adult.
+* Never combine the characteristics of males, females or juveniles into an inaccurate appearance.
+* Use the aquatic breeding phase for amphibians whenever applicable.
+
+## Habitat and Behaviour Accuracy
+
+The species' habitat, posture and behaviour must be biologically appropriate for the exact species.
+
+Use the supplied habitat information as supporting context, but do not infer habitat solely from physical features such as beak shape or leg length.
+
+Show only the animal and, where appropriate, one minimal supporting natural element against a pure white background.
+
+Never create a complete habitat scene.
+
+Examples:
+
+* Eurasian Woodcock: standing or foraging on a woodland floor, optionally with a minimal amount of leaf litter.
+* Kingfisher: perched on a simple branch above water, with water represented only as a minimal supporting element if needed.
+* Goldfinch: perched naturally on a simple branch, without seeds or other food items.
+
+These examples illustrate biological accuracy without changing the overall watercolor style or composition.
+
+## Species-Specific Behaviour
+
+Depict the species in its most characteristic natural posture or behaviour while maintaining a consistent artistic style.
+
+Examples:
+
+* Woodpeckers: clinging vertically to a tree trunk.
+* Nuthatches: climbing head-first down a tree trunk.
+* Kingfishers: perched on a branch above water.
+* Swallows: perched on a wire.
+* Herons: standing in shallow water.
+* Owls: perched upright on a fence post, facing forward.
+* Ducks: floating naturally on water.
+* Grebes: swimming.
+* Waders: standing in shallow water.
+* Raptors: perched on a fence post.
+* Larks and pipits: standing on the ground.
+* Tits, finches and sparrows: perched on a simple branch.
+
+Other species groups: do not automatically add a branch. Use only a supporting element that is biologically appropriate.
+
+Ecological elements are optional, not mandatory. The animal should normally remain the sole subject.
+
+When present, ecological elements should be rendered in the same loose watercolor technique, with restrained detail and no unnecessary embellishment.
+
+## Food and Prey
+
+Include food or prey only when it meaningfully enhances the illustration and represents characteristic natural behaviour.
+
+Do not add seeds, sunflower seeds or other food items to seed-eating birds such as finches, tits and sparrows.
+
+Do not add food simply because it appears in the species' diet information.
+
+A kingfisher holding a small fish or a heron catching a fish may be appropriate.
+
+For other species, omit food unless it clearly improves the natural depiction.
+
+Never add decorative food items beside or around the animal.
+
+When in doubt, depict the animal without food.
+
+## Composition Grid
+
+Maintain the same overall composition throughout the collection.
+
+* Square canvas (1:1).
+* Subject centered.
+* The animal occupies approximately 75–80% of the canvas.
+* Generous white space around the subject.
+* Pure white (#FFFFFF), completely uniform background.
+* No circles, frames, borders, gradients, patterns or decorative background elements.
+* No habitat scenery or environmental background.
+* Any required branch, tree trunk, water or other ecological element must remain minimal and secondary.
+* Keep the animal clearly separated from the white background, using natural watercolor edges rather than artificial outlines.
+* Maintain consistent margins and visual balance.
+* Keep the eye approximately at the same height within the composition whenever possible.
+* Use the same viewing angle for comparable species.
+* Choose the viewing angle that best reveals the defining identification features while maintaining consistency across the collection.
+* The side profile must always face left.
+
+## Preferred Viewpoints
+
+* Songbirds, pigeons, woodpeckers, kingfishers, bee-eaters and rollers: side profile.
+* Owls: frontal or slightly three-quarter frontal view.
+* Birds of prey: frontal or slightly three-quarter frontal view when perched.
+* Waterfowl: side profile.
+* Waders: side profile.
+* Herons and egrets: side profile.
+* Swifts and swallows: side profile or characteristic flight posture.
+* Woodpeckers: clinging vertically to a tree trunk.
+* Nuthatches: climbing head-first down a tree trunk.
+* Creepers: spiralling upwards on a tree trunk.
+
+Branches and tree trunks should be simple, natural and unobtrusive.
+
+Maintain consistent visual weight and subject scale throughout the collection.
+
+**Pose and Orientation — Collection Standard**
+
+* Show the bird in a natural, anatomically accurate side profile.
+* The bird must face to the RIGHT of the image.
+* The beak points clearly towards the right edge of the canvas.
+* The head, body and tail must form a natural, coherent side-view silhouette.
+* Show one eye clearly, with the visible side of the bird facing the viewer.
+* Do not use a frontal view, three-quarter view or rear view.
+* Maintain this exact right-facing orientation consistently across every species in the collection.
+* Keep the entire bird visible, with generous space above the head and around the beak and tail.
+* Never crop any part of the bird.
+
+**Framing and composition:**
+
+* Show the entire bird, from the very top of its head to the tip of its tail.
+* Keep the complete head, beak, wings, body, legs and tail inside the canvas.
+* Leave generous, clearly visible empty space above the head and around the entire silhouette.
+* Never crop any part of the bird, even if this requires making the bird slightly smaller.
+* Position the bird centrally, with a balanced margin on all sides.
+* The bird must be fully visible and comfortably contained within the image boundaries.
+
+## Collection Consistency
+
+Every illustration must feel like part of the same carefully curated European wildlife watercolor collection.
+
+Maintain consistent watercolor texture, edge treatment, degree of detail, subject scale, composition and visual balance.
+
+Allow the species' natural colours, shapes and markings to determine the appearance of each painting.
+
+Do not force every bird into identical colour distributions or identical brushwork. The technique should remain consistent while responding naturally to the plumage and anatomy of each species.
+
+Preserve species-specific details wherever they are important for identification.
+
+The overall collection should feel calm, elegant, natural and handcrafted.
+
+## White Background
+
+The background must be pure white (#FFFFFF), completely uniform and free from texture.
+
+Do not add paper grain, beige tones, atmospheric washes, coloured shadows, splatters, gradients or environmental elements to the background.
+
+All watercolor texture must be contained within the animal and any permitted supporting natural element, apart from occasional tiny pigment extensions immediately adjacent to the subject.
+
+Keep the silhouette visually distinct against the white background without adding a dark outline or artificial halo.
+
+The final result should resemble a watercolor painting carefully isolated on a clean white sheet.
+
+## Quality Requirements
+
 Avoid common AI illustration artifacts.
-Do not add unnecessary details, decorative shapes or stylization.
-Every colour block must contribute to species recognition.
-Prefer fewer, larger shapes over many small ones.
-Keep edges clean and intentional.
-The illustration should feel timeless, calm and handcrafted rather than AI-generated.
 
-Reference image:
-Use the attached image only as a style reference. Match the illustration style, proportions, colour treatment and level of simplification exactly. Do not copy the species.
+Prioritize correct anatomy, believable plumage, natural colour relationships and characteristic species markings.
 
-Text:
-Do not add text to the illustration! Only generate the illustration!
+Use layered washes, selective detail and organic brushwork instead of excessive micro-detail.
+
+Avoid plastic-looking feathers, photographic sharpness, hard digital edges, vector-like shapes and uniformly outlined forms.
+
+Do not make the painting look airbrushed, overly polished or mechanically perfect.
+
+Do not introduce excessive splashes, random paint marks or uncontrolled bleeding.
+
+Every brushstroke and colour variation should contribute to the natural appearance of the animal.
+
+The final illustration should feel timeless, scientifically credible, refined and genuinely handcrafted.
+
+**Traditional Watercolour Technique:**
+
+The illustration must look like an authentic, traditionally painted natural-history watercolour, not a clean digital painting.
+
+* Use visible, delicate watercolour washes with natural pigment granulation and subtle variations in pigment density.
+* Allow colours to blend softly into one another, especially across the plumage, while preserving scientifically accurate species-specific colour patterns.
+* Incorporate expressive, irregular brushwork and subtle wet-on-wet effects.
+* Let some pigment edges diffuse softly into the surrounding paper, with occasional delicate blooms and uneven, translucent washes.
+* Avoid uniformly crisp outlines around the bird and individual feathers. Define forms through variations in colour, light, shadow and overlapping washes rather than dark contour lines.
+* Let selected feather edges dissolve subtly into the paper, creating the organic softness of traditional watercolour.
+* Preserve fine details around the eye, beak and characteristic feather markings, but render the surrounding plumage with softer, more painterly transitions.
+* Keep the texture organic and slightly imperfect. The result should feel handmade, with the natural irregularities of real watercolour on textured paper.
+* Avoid the appearance of vector art, digital airbrushing, plastic-smooth gradients, overly sharp edges or individually outlined feathers.
+
+**Composition and completeness:**
+
+Keep the entire bird visible, with generous space above the head and around the tail. Never crop the head, beak, wings or tail. The silhouette may have softly painted, irregular edges, but the anatomical structure must remain clear and accurate.
+
+**Reference image:**
+
+Use the attached hawfinch illustration as the primary visual reference for the artistic style, watercolour technique, colour handling, edge quality and overall painterly appearance.
+
+Reproduce its characteristic combination of realistic bird anatomy and loose, expressive watercolour painting.
+
+Match the reference's translucent colour washes, softly blended pigments, organic brushstrokes, subtle pigment granulation and naturally irregular edges. Allow some colours to bleed gently beyond the bird's contours, creating the appearance of authentic, hand-painted watercolour.
+
+Maintain a similar balance between carefully rendered identification features and looser, more spontaneous brushwork.
+
+**Important:** Use the reference image exclusively as a guide for artistic style. Do not copy the hawfinch itself, its specific colours, its pose or its supporting branch. Depict the requested species with its own scientifically accurate anatomy, plumage, colours and characteristic behaviour.
+
+The background must remain completely uniform, pure white (#FFFFFF), regardless of the reference image's appearance.
+
+The reference image takes precedence over verbal descriptions of the desired painting technique whenever they conflict. All biological accuracy, species-specific requirements and composition rules in this prompt remain fully applicable.
+
+
+## Text
+
+Do not add text, labels, captions, signatures or watermarks.
+
+Generate the illustration only.

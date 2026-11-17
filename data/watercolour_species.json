@@ -1,0 +1,26 @@
+[
+  {
+    "dutch": "IJsvogel",
+    "scientific": "Alcedo atthis",
+    "english": "Common kingfisher",
+    "habitat": "Riparian",
+    "diet": "Fish",
+    "external_id": 10642
+  },
+  {
+    "dutch": "Blauwe reiger",
+    "scientific": "Ardea cinerea",
+    "english": "Grey heron",
+    "habitat": "Wetland",
+    "diet": "Fish",
+    "external_id": 8064
+  },
+  {
+    "dutch": "Koolmees",
+    "scientific": "Parus major",
+    "english": "Great tit",
+    "habitat": "Forest",
+    "diet": "Invertebrate",
+    "external_id": 23793
+  }
+]

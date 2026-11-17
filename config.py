@@ -18,6 +18,17 @@ CROP_DIR = BASE_DIR / "crops"
 DATABASE_PATH = BASE_DIR / "veldassistent.db"
 LOG_DIR = BASE_DIR / "logs"
 REFERENCE_IMAGE = BASE_DIR / "references" / "illustration_style.png"
+
+# Referentieafbeelding voor VWG
+VWG_REFERENCE_IMAGE = (
+    BASE_DIR / "references" / "vwg_illustration_style.png"
+)
+
+# Referentieafbeelding voor WATERCOLOUR
+WATERCOLOUR_REFERENCE_IMAGE = (
+    BASE_DIR / "references" / "watercolour_illustration_style.png"
+)
+
 GENERATED_SPECIES_DIR = BASE_DIR / "generated" / "species"
 GENERATED_SPECIESHABITAT_DIR = BASE_DIR / "generated" / "habitats"
 MEDIA_URL = "https://oostakkerbos.be/media/"

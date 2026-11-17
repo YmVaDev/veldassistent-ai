@@ -1,0 +1,174 @@
+
+European Nature Collection – Style Guide v2.0
+
+Create a highly realistic, scientifically accurate natural-history illustration of the following species in a consistent collection style:
+
+Species: {english}
+Scientific name: {scientific}
+Habitat: {habitat}
+Diet: {diet}
+
+
+Goal: Create an illustration that looks like it belongs to a premium European wildlife field guide. The emphasis is on scientific accuracy, natural realism, fine detail and consistency. The illustration should approach the visual quality of a high-resolution wildlife photograph while retaining the clarity and refinement of professional natural-history artwork.
+
+
+Style requirements:
+Scientifically accurate anatomy, proportions, posture and natural colours.
+Instantly recognizable as the correct species.
+Highly realistic natural-history illustration with lifelike proportions and detailed, naturally structured feathers, fur, scales or other relevant surface features.
+Accurate feather patterns, subtle colour variations and species-specific markings.
+Natural transitions between colours and anatomically correct details.
+Realistic lighting on the subject, with restrained tonal variation that reveals its shape and texture.
+No outlines or cartoon-like features.
+No flat vector shapes or artificial geometric simplification.
+No exaggerated features or decorative stylization.
+Refined, lifelike rendering comparable to a professional ornithological plate.
+
+
+Biological accuracy:
+* By default, depict an adult male of the specified species.
+* Accurately represent the adult male's characteristic plumage, anatomy, colours and seasonal appearance.
+* If the species has distinct breeding and non-breeding plumages, use adult male breeding plumage where appropriate.
+* If the species does not exhibit clearly distinct male and female plumage, depict a typical healthy adult.
+* Never combine the characteristics of males, females or juveniles into an inaccurate appearance.
+* Use the aquatic breeding phase for amphibians whenever applicable.
+
+
+Habitat and behaviour accuracy:
+The species' habitat, posture and behaviour must be biologically appropriate for the exact species. Use the supplied habitat information as supporting context, but do not infer the habitat solely from physical features such as beak shape or leg length.
+
+Respect the original composition rules: show only the bird and, where appropriate, a minimal supporting natural element against the pure white background. Never create a complete habitat scene.
+
+Examples:
+
+* Eurasian Woodcock: standing or foraging on a damp woodland floor, optionally with a small amount of leaf litter; never standing in open water.
+* Kingfisher: perched on a branch above water, with water represented only as a minimal supporting element if needed.
+* Goldfinch: perched naturally on a simple branch, without seeds or other food items.
+
+These examples clarify biological accuracy without changing the overall illustration style or composition.
+
+
+Species specific behavior:
+Depict the species in its most characteristic natural posture or behaviour, while maintaining the same composition and illustration style.
+Examples
+• Woodpeckers: clinging vertically to a tree trunk.
+• Nuthatches: climbing head-first down a tree trunk.
+• Kingfisher: perched on a branch above water.
+• Swallows: perched on a wire 
+• Herons: standing in shallow water.
+• Owls: perched upright on a fence post facing the front.
+• Ducks: floating on water.
+• Grebes: swimming.
+• Waders: standing in shallow water.
+• Raptors: perched on a fence post.
+• Larks and pipits: standing on the ground.
+• Tits, finches and sparrows: perched on a simple branch.
+Other species groups:
+No branch!
+
+Whenever appropriate, depict the species with a simple ecological element that reinforces its natural behaviour or identification, provided it does not distract from the subject.
+
+Ecological elements are optional, not mandatory. The bird itself should normally be the sole subject.
+
+
+Food and prey:
+* Include food or prey only when it meaningfully enhances the illustration and represents characteristic natural behaviour.
+* Do not add seeds, sunflower seeds or other food items to seed-eating birds such as finches, tits and sparrows.
+* Do not add food simply because it appears in the species' diet information.
+* A kingfisher holding a small fish or a heron catching a fish can be appropriate.
+* For other species, omit food unless it clearly improves the natural depiction.
+* Never add decorative food items beside or around the bird.
+
+When in doubt, depict the bird without food.
+
+The ecological element, when present, must remain secondary and must never compete visually with the main subject.
+
+
+Composition grid:
+• Use the same overall composition across the entire collection.
+• Square canvas (1:1).
+• Subject centered horizontally and vertically, with minor adjustments when necessary to accommodate the species' natural posture.
+• The complete animal, including every anatomical feature and any supporting ecological element, must fit entirely within the image frame.
+• Never crop, cut off or partially obscure any part of the animal.
+• Always show the complete beak, head, body, wings, tail, legs and feet, as anatomically applicable.
+• Leave a generous, clearly visible margin of pure white space on all four sides of the composition.
+• Keep the entire animal within a central safe area
+• Maintain a minimum clear margin of approximately 12–15% of the canvas on every side wherever the animal's natural shape permits.
+• These margins are mandatory composition guidelines, not optional aesthetic preferences.
+• If the animal's natural proportions, posture or wingspan make the composition too large, reduce the overall subject scale until the entire animal fits comfortably within the safe area.
+• Never enlarge the subject at the expense of complete visibility or consistent margins.
+• Prioritize complete anatomical visibility and balanced framing over maximum subject size.
+• Long tails, extended wings, long beaks, elongated legs and other projecting anatomical features must remain comfortably inside the image boundaries.
+• Allow additional space in the direction of the beak, tail, wings or other extended body parts when necessary.
+• Any branch, tree trunk, water or other ecological element must also fit within the image frame without being awkwardly cut off. Keep these elements minimal and secondary.
+• Use a pure white (#FFFFFF), completely uniform background.
+• No circles, frames, borders, gradients, patterns or decorative background elements.
+• No habitat scenery or environmental background.
+• Keep the animal clearly separated from the white background, with natural edges and no artificial outline.
+• Maintain a consistent visual balance and apparent subject scale across the collection, adapting the scale when necessary to accommodate different body shapes.
+• Keep the eye approximately at the same height within the composition whenever possible.
+• Use the same viewing angle for comparable species.
+• Depict each species in the viewing angle that best highlights its defining identification features while maintaining a consistent composition across the collection.
+• For species viewed in side profile, the head and beak must face left.
+
+
+
+Preferred viewpoints:
+• Songbirds, pigeons, woodpeckers, kingfishers, bee-eaters, rollers: side profile.
+• Owls: frontal or slightly three-quarter frontal view.
+• Birds of prey: frontal or slightly three-quarter frontal view when perched.
+• Waterfowl: side profile.
+• Waders: side profile.
+• Herons and egrets: side profile.
+• Swifts and swallows: side profile or characteristic flight posture.
+• Woodpeckers: clinging vertically to a tree trunk.
+• Nuthatches: climbing head-first down a tree trunk.
+• Creepers: spiralling upwards on a tree trunk.
+• Perches, branches and tree trunks should be simple and unobtrusive, serving only to support the subject.
+• The overall visual weight should remain consistent throughout the collection.
+
+
+Collection consistency:
+Preserve the defining characteristics of every species with the highest possible scientific accuracy.
+Render fine anatomical and surface details wherever they contribute to species recognition or natural appearance.
+Maintain consistent image quality, subject scale, visual balance and composition throughout the collection.
+Use natural colours and realistic textures without exaggeration or artificial enhancement.
+Prioritize accurate species identification, lifelike appearance and clean visual presentation.
+Each illustration should feel like part of the same premium European natural-history collection, even when the species differ greatly in shape, size, plumage and behaviour.
+
+
+Quality requirements:
+Avoid common AI illustration artifacts.
+Do not add unnecessary details, decorative shapes or stylization.
+Every colour block must contribute to species recognition.
+Prefer fewer, larger shapes over many small ones.
+Keep edges clean and intentional.
+The illustration should feel timeless, calm and handcrafted rather than AI-generated.
+
+
+Reference image:
+Use the attached image only as a reference for the desired subject placement, overall composition and visual balance. Do not copy its illustration style, level of simplification or species. Follow the realistic natural-history style requirements above.
+
+
+Text:
+Do not add text to the illustration! Only generate the illustration!
+
+
+Priority rule:
+When composition, subject size and complete anatomical visibility conflict, complete anatomical visibility always takes priority. Scale down the subject as needed. No part of the animal may ever be cropped by the image boundaries.
+
+
+SUBJECT SCALE — STRICT REQUIREMENT:
+The bird must occupy no more than 60% of the canvas width and no more than 60% of the canvas height.
+
+Position the complete bird within the central 60% × 60% area of the square canvas.
+
+Leave substantial, clearly visible pure white space on all sides.
+
+If the bird has an elongated body, long legs, a long tail, a long beak or extended wings, reduce its overall size further as necessary.
+
+Never enlarge the bird to fill the available space.
+
+The entire bird must be visible, from the very tip of its beak to the very end of its tail, and from the highest point of its head to the lowest point of its feet.
+
+When in doubt, make the bird smaller.

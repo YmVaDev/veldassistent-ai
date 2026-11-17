@@ -1,16 +1,9 @@
 
+
 European Nature Collection – Habitat Banner
 
 Style:
 Match the illustration style of the attached artwork perfectly.
-Minimalist flat vector.
-No outlines.
-No gradients.
-No shadows.
-No textures.
-Large clean colour shapes.
-Same colour palette.
-Same level of simplification.
 The habitat must adapt to the colour palette of the attached illustration.
 
 Habitat:
@@ -35,6 +28,22 @@ Avoid placing important elements near the edges.
 Leave sufficient negative space for optional page titles or text overlays.
 Calm composition with generous negative space.
 Create depth using overlapping simplified shapes.
-Doe not include the attached illustration! 
+Do not include the attached illustration! 
 
+### Colour Harmony — Match the Bird Illustration
+
+Use the attached bird illustration as the primary colour palette reference for the habitat painting.
+
+* Carefully observe the dominant colours, secondary colours, undertones and overall colour temperature of the bird illustration.
+* Derive the habitat painting's colour palette directly from the bird's plumage.
+* Reinterpret these colours naturally throughout the landscape: in foliage, grasses, water, soil, rocks, distant vegetation, atmospheric haze and subtle reflected light.
+* Use the bird's dominant colours as the main visual accents, supported by muted, natural greens, earthy browns and soft atmospheric neutrals.
+* Preserve the habitat's scientific and ecological accuracy. The landscape must remain appropriate for the specified habitat; never introduce unnatural colours merely to match the bird.
+* Keep the colour relationship subtle, sophisticated and harmonious, as if both illustrations were painted by the same artist for a single premium European natural-history collection.
+* Match the bird illustration's saturation, softness, warmth or coolness, and traditional watercolour character.
+* Do not use a generic landscape colour palette independently of the bird reference.
+* Do not simply copy the bird's colours as isolated patches. Integrate them organically into the landscape.
+* The result must feel visually connected to the bird illustration, without containing the bird itself.
+
+**Important:** The attached bird illustration is the authoritative reference for colour harmony and artistic style. The written habitat description determines the ecology; the bird image determines the colour palette.
 

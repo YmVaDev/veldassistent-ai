@@ -52,22 +52,17 @@ class IllustrationPipeline:
             ]
         )
 
-
     def generate_habitat_illustration(
         self,
         species,
         image,
         habitat_image_path
     ):
-
-        prompt = self.builder.build_habitat_illustration(
-            species
-        )
+        prompt = self.builder.build_habitat_illustration(species)
 
         return self.provider.generate(
             prompt=prompt,
             output_path=habitat_image_path,
-            reference_images=[
-                image
-            ]
+            reference_images=[image],
+            size="1536x1024"
         )
