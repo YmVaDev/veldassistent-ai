@@ -1,5 +1,20 @@
 
-from config import MEDIA_URL
+from pathlib import Path
+from config import MEDIA_URL, BASE_DIR
+
+
+SPECIES_DIR = BASE_DIR / "generated" / "species"
+HABITAT_DIR = BASE_DIR / "generated" / "habitats"
+
+
+def get_image_url(directory, species_id):
+    image_path = directory / f"{species_id}.webp"
+
+    if image_path.is_file():
+        return MEDIA_URL + f"{directory.name}/{species_id}.webp"
+
+    return None
+
 
 def observation_to_public(observation, species=None):
 
@@ -10,22 +25,16 @@ def observation_to_public(observation, species=None):
     }
 
     if species:
-
         data["species"] = {
             "id": species["id"],
             "name": species["english"],
             "scientific": species["scientific"],
-            "image_url": (
-                MEDIA_URL +
-                f"species/{species['id']}.webp"
-            ),
-            "habitat_image_url": (
-                MEDIA_URL +
-                f"habitats/{species['id']}.webp"
-            )
+            "image_url": get_image_url(SPECIES_DIR, species["id"]),
+            "habitat_image_url": get_image_url(HABITAT_DIR, species["id"])
         }
 
     return data
+
 
 def serialize_observation(row, db):
 
@@ -36,34 +45,24 @@ def serialize_observation(row, db):
         "world": row["world"]
     }
 
-    # afbeelding
     if row["crop_path"]:
         data["image"] = {
             "crop_url": MEDIA_URL + row["crop_path"]
         }
 
-    # soort ophalen
-    species = db.get_species_for_observation(
-        row["id"]
-    )
+    species = db.get_species_for_observation(row["id"])
 
     if species:
-
         data["species"] = {
             "id": species["id"],
             "name": species["english"],
             "scientific": species["scientific"],
-            "image_url": (
-                MEDIA_URL +
-                f"species/{species['id']}.webp"
-            ),
-            "habitat_image_url": (
-                MEDIA_URL +
-                f"habitats/{species['id']}.webp"
-            )
+            "image_url": get_image_url(SPECIES_DIR, species["id"]),
+            "habitat_image_url": get_image_url(HABITAT_DIR, species["id"])
         }
 
     return data
+
 
 def serialize_species(row):
 
@@ -73,17 +72,13 @@ def serialize_species(row):
         "scientific_name": row["scientific"],
         "habitat": row["habitat"],
         "diet": row["diet"],
-        "image_url": (
-            MEDIA_URL +
-            f"species/{row['id']}.webp"
-        ),
-        "habitat_image_url": (
-            MEDIA_URL +
-            f"habitats/{row['id']}.webp"
-        )
+        "image_url": get_image_url(SPECIES_DIR, row["id"]),
+        "habitat_image_url": get_image_url(HABITAT_DIR, row["id"])
     }
 
+
 def serialize_species_observation(row):
+
     return {
         "id": row["observation_id"],
         "photo": row["photo_path"],

@@ -847,4 +847,28 @@ class Database:
         """, (species_id,))
 
         return cursor.fetchall()
-            
+
+
+    def get_confirmed_species(self):
+
+        cursor = self.cursor()
+
+        cursor.execute("""
+            SELECT DISTINCT
+                s.*
+            FROM species s
+
+            JOIN reviews r
+                ON r.confirmed_species_id = s.id
+
+            JOIN observations o
+                ON o.id = r.observation_id
+
+            WHERE
+                r.confirmed = 1
+                AND o.status = 'reviewed'
+
+            ORDER BY s.english
+        """)
+
+        return cursor.fetchall()

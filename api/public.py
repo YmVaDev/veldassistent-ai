@@ -3,6 +3,7 @@ from fastapi import APIRouter, HTTPException
 from storage.database import Database
 from api.serializers import observation_to_public
 from api.serializers import serialize_species_observation
+from api.serializers import serialize_species
 
 router = APIRouter(
     prefix="/api",
@@ -11,6 +12,16 @@ router = APIRouter(
 
 db = Database()
 
+@router.get("/species/observed")
+def observed_species():
+
+    rows = db.get_confirmed_species()
+
+    return {
+        "success": True,
+        "count": len(rows),
+        "data": [serialize_species(row) for row in rows]
+    }
 
 @router.get("/species/{species_id}")
 def get_species(species_id: int):

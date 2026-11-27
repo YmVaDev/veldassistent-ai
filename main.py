@@ -30,6 +30,7 @@ from api.serializers import (
 from cameras.static_camera import StaticCamera
 from config import (
     API_VERSION,
+    BASE_DIR,
     BASE_URL,
     DATABASE_PATH,
     GENERATED_SPECIES_DIR,
@@ -59,6 +60,7 @@ from logger import logger
 from services.illustration_service import IllustrationService
 from storage.database import Database
 from cameras.ptz_camera import PTZCamera
+from cameras.video_recorder import VideoRecorder
 
 import subprocess
 from fastapi.responses import HTMLResponse
@@ -129,6 +131,12 @@ app.include_router(public_router)
 
 engine = Engine()
 
+video_recorder = VideoRecorder(
+    rtsp_url=PTZ_RTSP_URL,
+    output_dir=BASE_DIR / "recordings",
+    threshold=85.0,
+)
+
 for model in load_models():
     engine.add_model(model)
 
@@ -171,10 +179,12 @@ def process_rtsp_frame(
     """
 
     try:
-        process_incoming(
+        result = process_incoming(
             src_path,
             camera_key
         )
+
+        video_recorder.maybe_record(result)
 
     except Exception:
         logger.exception(
