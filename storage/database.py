@@ -672,6 +672,7 @@ class Database:
         cursor.execute("""
             SELECT
                 o.*,
+                p.location,
                 p.world
             FROM observations o
 
@@ -726,6 +727,7 @@ class Database:
         cursor.execute("""
             SELECT
                 o.*,
+                p.location,
                 p.world
             FROM observations o
 
@@ -759,6 +761,8 @@ class Database:
                 o.id AS observation_id,
                 o.created_at,
                 o.crop_path,
+
+                p.location,
 
                 p.world,
 
@@ -824,6 +828,7 @@ class Database:
             SELECT
                 o.id AS observation_id,
                 p.relative_path AS photo_path,
+                p.location,
                 p.world,
                 o.created_at,
                 r.confirmed_species_id,
