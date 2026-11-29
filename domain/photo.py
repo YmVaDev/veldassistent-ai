@@ -27,6 +27,8 @@ class Photo:
 
         self.height = height
 
+        self.location = location
+
         self.world = world
 
         self.created_at = created_at or datetime.now(timezone.utc)
