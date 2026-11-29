@@ -41,6 +41,7 @@ def serialize_observation(row, db):
     data = {
         "id": row["id"],
         "status": row["status"],
+        "location": row["location"],
         "created_at": row["created_at"],
         "world": row["world"]
     }
@@ -82,6 +83,7 @@ def serialize_species_observation(row):
     return {
         "id": row["observation_id"],
         "photo": row["photo_path"],
+        "location": row["location"],
         "world": row["world"],
         "species_id": row["confirmed_species_id"],
         "species": row["english"],
