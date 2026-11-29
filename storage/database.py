@@ -441,6 +441,7 @@ class Database:
                 p.rank,
 
                 s.id AS species_id,
+                s.dutch_name,
                 s.scientific,
                 s.priority
 
@@ -486,14 +487,15 @@ class Database:
                     "predictions": []
                 }
 
-            reviews[observation_id]["predictions"].append({
-                "species": row["species"],
-                "score": row["score"],
-                "rank": row["rank"],
-                "species_id": row["species_id"],
-                "scientific": row["scientific"],
-                "priority": row["priority"],
-            })
+                reviews[observation_id]["predictions"].append({
+                    "species": row["dutch_name"] or row["species"],
+                    "english_name": row["species"],
+                    "score": row["score"],
+                    "rank": row["rank"],
+                    "species_id": row["species_id"],
+                    "scientific": row["scientific"],
+                    "priority": row["priority"],
+                })
 
         return list(reviews.values())
 
@@ -512,6 +514,7 @@ class Database:
                 p.rank,
 
                 s.id AS species_id,
+                s.dutch_name,
                 s.scientific,
                 s.priority
 
@@ -532,10 +535,11 @@ class Database:
                 p.rank
         """, (observation_id,))
 
-        rows = [
-            dict(row)
-            for row in cursor.fetchall()
-        ]
+        rows = [dict(row) for row in cursor.fetchall()]
+
+        for row in rows:
+            row["english_name"] = row["species"]
+            row["species"] = row["dutch_name"] or row["species"]
 
         for row in rows:
 
@@ -769,6 +773,7 @@ class Database:
                 r.confirmed_species_id,
 
                 s.english AS species,
+                s.dutch_name,
                 s.scientific,
                 s.species_image_path,
                 s.habitat_image_path
@@ -833,6 +838,7 @@ class Database:
                 o.created_at,
                 r.confirmed_species_id,
                 s.english,
+                s.dutch_name,
                 s.species_image_path,
                 s.habitat_image_path
 

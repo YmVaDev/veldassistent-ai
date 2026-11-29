@@ -16,6 +16,15 @@ def get_image_url(directory, species_id):
     return None
 
 
+def get_species_name(row):
+    keys = row.keys()
+
+    if "dutch_name" in keys and row["dutch_name"]:
+        return row["dutch_name"]
+
+    return row["english"]
+
+
 def observation_to_public(observation, species=None):
 
     data = {
@@ -27,7 +36,8 @@ def observation_to_public(observation, species=None):
     if species:
         data["species"] = {
             "id": species["id"],
-            "name": species["english"],
+            "name": get_species_name(species),
+            "english_name": species["english"],
             "scientific": species["scientific"],
             "image_url": get_image_url(SPECIES_DIR, species["id"]),
             "habitat_image_url": get_image_url(HABITAT_DIR, species["id"])
@@ -56,7 +66,8 @@ def serialize_observation(row, db):
     if species:
         data["species"] = {
             "id": species["id"],
-            "name": species["english"],
+            "name": get_species_name(species),
+            "english_name": species["english"],
             "scientific": species["scientific"],
             "image_url": get_image_url(SPECIES_DIR, species["id"]),
             "habitat_image_url": get_image_url(HABITAT_DIR, species["id"])
@@ -69,7 +80,8 @@ def serialize_species(row):
 
     return {
         "id": row["id"],
-        "name": row["english"],
+        "name": get_species_name(row),
+        "english_name": row["english"],
         "scientific_name": row["scientific"],
         "habitat": row["habitat"],
         "diet": row["diet"],
@@ -86,7 +98,8 @@ def serialize_species_observation(row):
         "location": row["location"],
         "world": row["world"],
         "species_id": row["confirmed_species_id"],
-        "species": row["english"],
+        "species": get_species_name(row),
+        "english_name": row["english"],
         "species_image": row["species_image_path"],
         "habitat_image": row["habitat_image_path"],
         "date": row["created_at"]
