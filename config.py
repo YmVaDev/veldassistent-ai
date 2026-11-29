@@ -109,8 +109,8 @@ CAMERAS = {
 
     "wz520": {
         "name": "ANNKE WZ520",
-        "location": "RodeDel",
-        "world": "moeras",
+        "location": "Oostakkerbos",
+        "world": "bos",
     },
 
 }
