@@ -250,6 +250,26 @@ def migrate_photo_location(cursor):
 
         print("Added 'location' column to photos")
 
+def migrate_species_dutch_name(cursor):
+
+    cursor.execute("""
+        PRAGMA table_info(species)
+    """)
+
+    columns = [
+        row["name"]
+        for row in cursor.fetchall()
+    ]
+
+    if "dutch_name" not in columns:
+
+        cursor.execute("""
+            ALTER TABLE species
+            ADD COLUMN dutch_name TEXT
+        """)
+
+        print("Added 'dutch_name' column to species")
+
 
 # =========================================================
 # Database schema
@@ -280,6 +300,7 @@ def create_scheme():
 
     migrate_camera_world(cursor)
     migrate_photo_location(cursor)
+    migrate_species_dutch_name(cursor)
 
     # -----------------------------------------------------
     # Save
