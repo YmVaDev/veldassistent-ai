@@ -114,18 +114,17 @@ class Database:
 
         if row:
 
-            if world is not None:
+            cursor.execute("""
+                UPDATE cameras
+                SET location = ?, world = ?
+                WHERE id = ?
+            """, (
+                location,
+                world,
+                row["id"]
+            ))
 
-                cursor.execute("""
-                    UPDATE cameras
-                    SET world = ?
-                    WHERE id = ?
-                """, (
-                    world,
-                    row["id"]
-                ))
-
-                self.commit()
+            self.commit()
 
             return row["id"]
 
@@ -198,16 +197,18 @@ class Database:
                 taken_at,
                 width,
                 height,
+                location,
                 world,
                 created_at
             )
-            VALUES (?, ?, ?, ?, ?, ?, ?)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?)
         """, (
             photo.camera_id,
             photo.relative_path,
             photo.taken_at,
             photo.width,
             photo.height,
+            photo.location,
             photo.world,
             photo.created_at.isoformat()
         ))

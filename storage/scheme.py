@@ -89,6 +89,8 @@ def create_photos(cursor):
 
             height INTEGER,
 
+            location TEXT,
+
             world TEXT,
 
             created_at TEXT NOT NULL,
@@ -228,6 +230,26 @@ def migrate_camera_world(cursor):
 
         print("Added 'world' column to cameras")
 
+def migrate_photo_location(cursor):
+
+    cursor.execute("""
+        PRAGMA table_info(photos)
+    """)
+
+    columns = [
+        row["name"]
+        for row in cursor.fetchall()
+    ]
+
+    if "location" not in columns:
+
+        cursor.execute("""
+            ALTER TABLE photos
+            ADD COLUMN location TEXT
+        """)
+
+        print("Added 'location' column to photos")
+
 
 # =========================================================
 # Database schema
@@ -257,6 +279,7 @@ def create_scheme():
     # -----------------------------------------------------
 
     migrate_camera_world(cursor)
+    migrate_photo_location(cursor)
 
     # -----------------------------------------------------
     # Save

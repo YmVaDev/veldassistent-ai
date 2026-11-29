@@ -41,6 +41,7 @@ class Engine:
             width=width,
             height=height,
             taken_at=get_photo_timestamp(src_path),
+            location=camera["location"],
             world=camera["world"]
         )
 

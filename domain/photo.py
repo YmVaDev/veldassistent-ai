@@ -9,6 +9,7 @@ class Photo:
         taken_at=None,
         width=None,
         height=None,
+        location=None,
         world=None,
         id=None,
         created_at=None
