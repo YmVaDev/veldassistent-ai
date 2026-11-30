@@ -193,9 +193,19 @@ def calculate_scores(predictions):
 
     class_scores = predictions[:, 5:]
 
+    bird_scores = class_scores[:, 14]
+
     best_class = np.argmax(class_scores, axis=1)
 
     best_score = np.max(class_scores, axis=1)
+
+    for i in np.argsort(objectness * best_score)[::-1][:10]:
+        print(
+            f"YOLO BIRD CHECK: objectness={objectness[i]:.3f}, "
+            f"bird={bird_scores[i]:.3f}, "
+            f"best_class={best_class[i]}, "
+            f"best_score={best_score[i]:.3f}"
+        )
 
     scores = objectness * best_score
 
