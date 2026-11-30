@@ -206,6 +206,14 @@ def calculate_scores(predictions):
         f"combined max={np.max(scores):.4f}"
     )   
 
+    for i in np.argsort(scores)[::-1][:10]:
+    print(
+        f"YOLO TOP: class={best_class[i]}, "
+        f"objectness={objectness[i]:.3f}, "
+        f"class_score={best_score[i]:.3f}, "
+        f"combined={scores[i]:.3f}"
+    )
+
     return scores, best_class
 
 def nms_boxes(predictions, scores, score_threshold=0.15, nms_threshold=0.45):
