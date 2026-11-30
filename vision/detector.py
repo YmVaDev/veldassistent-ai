@@ -182,6 +182,13 @@ def calculate_scores(predictions):
 
     scores = objectness * best_score
 
+    print(
+        f"YOLO SCORE DEBUG: "
+        f"objectness max={np.max(objectness):.4f}, "
+        f"class max={np.max(best_score):.4f}, "
+        f"combined max={np.max(scores):.4f}"
+    )   
+
     return scores, best_class
 
 def nms_boxes(predictions, scores, score_threshold=0.15, nms_threshold=0.45):
