@@ -2,6 +2,7 @@
 import cv2
 import numpy as np
 import onnxruntime as ort
+import json
 from config import MODEL_DIR
 from vision.model_config import load_model_config
 
@@ -10,6 +11,15 @@ class Detector:
     def __init__(self, model_name):
 
         self.config = load_model_config(model_name)
+
+        detector_config_path = (
+            MODEL_DIR
+            / model_name
+            / self.config["detector"]["model"].replace(".onnx", "_model_config.json")
+        )
+
+        with open(detector_config_path, encoding="utf-8") as f:
+            self.model_config = json.load(f)
 
         self.input_size = self.config["detector"]["size"]
 
@@ -25,7 +35,8 @@ class Detector:
 
         tensor, ratio, pad = preprocess(
             image,
-            self.input_size
+            self.input_size,
+            self.model_config["preprocessing"]["pad_alignment"]
         )
 
         input_name = self.session.get_inputs()[0].name
@@ -39,7 +50,7 @@ class Detector:
 
         return output, ratio, pad
 
-def letterbox(image, new_shape, color=(114, 114, 114)):
+def letterbox(image, new_shape, color=(114, 114, 114), alignment="center"):
     h, w = image.shape[:2]
 
     r = min(new_shape[0] / h, new_shape[1] / w)
@@ -49,19 +60,25 @@ def letterbox(image, new_shape, color=(114, 114, 114)):
     dw = new_shape[1] - new_unpad[0]
     dh = new_shape[0] - new_unpad[1]
 
-    dw /= 2
-    dh /= 2
-
     resized = cv2.resize(
         image,
         new_unpad,
         interpolation=cv2.INTER_LINEAR
     )
 
-    top = int(round(dh - 0.1))
-    bottom = int(round(dh + 0.1))
-    left = int(round(dw - 0.1))
-    right = int(round(dw + 0.1))
+    if alignment == "top_left":
+        left = 0
+        top = 0
+        right = dw
+        bottom = dh
+    else:
+        dw /= 2
+        dh /= 2
+
+        left = int(round(dw - 0.1))
+        right = int(round(dw + 0.1))
+        top = int(round(dh - 0.1))
+        bottom = int(round(dh + 0.1))
 
     resized = cv2.copyMakeBorder(
         resized,
@@ -73,18 +90,18 @@ def letterbox(image, new_shape, color=(114, 114, 114)):
         value=color
     )
 
-    return resized, r, (dw, dh)
+    return resized, r, (left, top)
 
 
-def preprocess(image, input_size):
-    img, ratio, pad = letterbox(image, (input_size, input_size))
+def preprocess(image, input_size, alignment="center"):
+    img, ratio, pad = letterbox(
+        image,
+        (input_size, input_size),
+        alignment=alignment
+    )
 
     img = img.astype(np.float32)
-
-    # HWC -> CHW
     img = np.transpose(img, (2, 0, 1))
-
-    # Batch toevoegen
     img = np.expand_dims(img, axis=0)
 
     return img, ratio, pad
