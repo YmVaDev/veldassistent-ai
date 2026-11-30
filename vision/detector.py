@@ -207,12 +207,12 @@ def calculate_scores(predictions):
     )   
 
     for i in np.argsort(scores)[::-1][:10]:
-    print(
-        f"YOLO TOP: class={best_class[i]}, "
-        f"objectness={objectness[i]:.3f}, "
-        f"class_score={best_score[i]:.3f}, "
-        f"combined={scores[i]:.3f}"
-    )
+        print(
+            f"YOLO TOP: class={best_class[i]}, "
+            f"objectness={objectness[i]:.3f}, "
+            f"class_score={best_score[i]:.3f}, "
+            f"combined={scores[i]:.3f}"
+        )
 
     return scores, best_class
 
