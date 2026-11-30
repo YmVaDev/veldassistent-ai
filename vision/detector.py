@@ -184,7 +184,7 @@ def calculate_scores(predictions):
 
     return scores, best_class
 
-def nms_boxes(predictions, scores, score_threshold=0.30, nms_threshold=0.45):
+def nms_boxes(predictions, scores, score_threshold=0.15, nms_threshold=0.45):
 
     boxes = []
 
@@ -211,6 +211,13 @@ def nms_boxes(predictions, scores, score_threshold=0.30, nms_threshold=0.45):
 
         valid_scores.append(float(scores[i]))
         valid_indices.append(i)
+        
+    print(
+        f"YOLO DEBUG: {len(scores)} kandidaten, "
+        f"{len(valid_scores)} boven drempel "
+        f"{score_threshold}, "
+        f"hoogste score: {float(np.max(scores)):.3f}"
+    )
 
     indices = cv2.dnn.NMSBoxes(
         boxes,
