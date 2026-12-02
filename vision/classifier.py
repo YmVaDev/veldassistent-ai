@@ -1,4 +1,5 @@
 
+import json
 import numpy as np
 import onnxruntime as ort
 from PIL import Image
@@ -15,13 +16,23 @@ class Classifier:
         model = MODEL_DIR / model_name / self.config["classifier"]["model"]
         labels = MODEL_DIR / model_name / self.config["classifier"]["labels"]
 
+        locations_path = (
+            MODEL_DIR
+            / model_name
+            / "classifier"
+            / "species_locations.json"
+        )
+
+        with open(locations_path, "r", encoding="utf-8") as f:
+            self.species_locations = json.load(f)
+
         self.session = ort.InferenceSession(model)
 
         with open(labels, "r", encoding="utf-8") as f:
             self.labels = [line.strip() for line in f]
 
 
-    def classify(self, image):
+    def classify(self, image, location=None, world=None):
 
         # OpenCV (BGR) -> RGB
         image = image[:, :, ::-1]
@@ -58,7 +69,21 @@ class Classifier:
 
         probs = exp / np.sum(exp)
 
-        indices = np.argsort(probs)[::-1][:5]
+        # Locatiegebonden scorecorrectie
+        weights = np.ones(len(self.labels), dtype=np.float32)
+
+        world_key = (world or "").lower()
+
+        for idx, species in enumerate(self.labels):
+            settings = self.species_locations.get(species, {})
+            weights[idx] = settings.get(world_key, 1.0)
+
+        adjusted_probs = probs * weights
+
+        # Opnieuw normaliseren
+        adjusted_probs /= np.sum(adjusted_probs)
+
+        indices = np.argsort(adjusted_probs)[::-1][:5]
 
         predictions = []
 
@@ -68,7 +93,7 @@ class Classifier:
                 Prediction(
                     species=self.labels[idx],
                     score=round(
-                        float(probs[idx]) * 100,
+                        float(adjusted_probs[idx]) * 100
                         1
                     ),
                     rank=rank

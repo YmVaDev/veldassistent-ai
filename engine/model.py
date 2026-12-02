@@ -73,7 +73,7 @@ class AIModel:
             self.species_settings = json.load(f)
 
 
-    def process(self, src_path):
+    def process(self, src_path, location=None, world=None):
 
         observations = []
 
@@ -144,7 +144,9 @@ class AIModel:
 
             predictions = (
                 self.classifier.classify(
-                    crop
+                    crop,
+                    location=location,
+                    world=world
                 )
             )
 

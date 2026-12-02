@@ -46,9 +46,11 @@ class Engine:
         )
 
         for model in self.models:
-
-            result = model.process(src_path)
-
+            result = model.process(
+                src_path,
+                location=camera["location"],
+                world=camera["world"]
+            )
             detections.extend(result["detections"])
             objects.extend(result["objects"])
 
