@@ -93,7 +93,7 @@ class Classifier:
                 Prediction(
                     species=self.labels[idx],
                     score=round(
-                        float(adjusted_probs[idx]) * 100
+                        float(adjusted_probs[idx]) * 100,
                         1
                     ),
                     rank=rank
