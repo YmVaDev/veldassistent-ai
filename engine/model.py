@@ -104,35 +104,60 @@ class AIModel:
             src_path
         )
 
-        output, ratio, pad = (
-            self.detector.inference(image)
-        )
+        # =================================================
+        # Detectie
+        # =================================================
 
-        decoded = decode_outputs(
-            output,
-            self.detector.input_size
-        )
+        if self.detector_type == "megadetector_v6":
 
-        scores, classes = calculate_scores(
-            decoded
-        )
+            detections = self.detector.inference(
+                image
+            )
 
-        detections = nms_boxes(
-            decoded,
-            scores
-        )
+            crop_context = self.detector.context
 
-        detections = scale_boxes(
-            detections,
-            ratio,
-            pad
-        )
+            print(
+                f"MEGADETECTOR V6: {len(detections)} detecties"
+            )
+
+        else:
+
+            output, ratio, pad = (
+                self.detector.inference(image)
+            )
+
+            decoded = decode_outputs(
+                output,
+                self.detector.input_size
+            )
+
+            scores, classes = calculate_scores(
+                decoded
+            )
+
+            detections = nms_boxes(
+                decoded,
+                scores
+            )
+
+            detections = scale_boxes(
+                detections,
+                ratio,
+                pad
+            )
+
+            crop_context = 0.0
+
+        # =================================================
+        # Crops
+        # =================================================
 
         crops = crop_detections(
             image,
-            detections
+            detections,
+            context=crop_context
         )
-
+        
         results = []
 
         os.makedirs(
