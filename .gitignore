@@ -41,3 +41,18 @@ recordings/
 # Backup files
 *.backup
 *.backup-*
+
+# Development environments
+.venv*/
+.venv-*/
+
+# External repositories and caches
+deepfaune-src/
+pip-cache/
+
+# Test data and runtime output
+test_images/
+runs/
+
+# Backup files
+*.backup*

@@ -137,7 +137,7 @@ video_recorder = VideoRecorder(
     threshold=85.0,
 )
 
-for model in load_models():
+for model in load_models(model_ids={"birds_v2"}):
     engine.add_model(model)
 
 

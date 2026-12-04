@@ -318,7 +318,7 @@ def scale_boxes(detections, ratio, pad):
 
     return scaled
 
-def crop_detections(image, detections):
+def crop_detections(image, detections, context=0.0):
 
     crops = []
 
@@ -328,11 +328,18 @@ def crop_detections(image, detections):
 
         x1, y1, x2, y2 = det["box"]
 
-        x1 = max(0, x1)
-        y1 = max(0, y1)
+        box_w = x2 - x1
+        box_h = y2 - y1
 
-        x2 = min(w, x2)
-        y2 = min(h, y2)
+        # Extra context rondom de detectie
+        margin_x = box_w * context
+        margin_y = box_h * context
+
+        x1 = max(0, int(x1 - margin_x))
+        y1 = max(0, int(y1 - margin_y))
+
+        x2 = min(w, int(x2 + margin_x))
+        y2 = min(h, int(y2 + margin_y))
 
         crop = image[y1:y2, x1:x2]
 

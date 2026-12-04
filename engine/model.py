@@ -15,6 +15,8 @@ from vision.detector import (
     crop_detections,
 )
 
+from vision.megadetector_client import MegaDetectorClient
+
 from vision.classifier import Classifier
 from vision.model_config import load_model_config
 
@@ -33,9 +35,30 @@ class AIModel:
             model_name
         )
 
-        self.detector = Detector(
-            model_name
+        detector_type = self.config["detector"].get(
+            "type",
+            "yolox"
         )
+
+        if detector_type == "megadetector_v6":
+
+            self.detector = MegaDetectorClient(
+                model_name
+            )
+
+        elif detector_type == "yolox":
+
+            self.detector = Detector(
+                model_name
+            )
+
+        else:
+
+            raise ValueError(
+                f"Onbekend detectortype: {detector_type}"
+            )
+
+        self.detector_type = detector_type
 
         self.classifier = Classifier(
             model_name
